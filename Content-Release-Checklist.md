@@ -25,4 +25,7 @@ rake granblue:download_images[model, id1, id2, ...]
 rake pg_search:multisearch:rebuild[model]
 ```
 
+## User tasks
+
 - [ ] Update the `UpdatesPage` in https://github.com/jedmund/hensei-web
+- [ ] Update the `app_updates` table to generate a new toast message for all users
