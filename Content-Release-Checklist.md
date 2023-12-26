@@ -1,3 +1,5 @@
+## Database tasks
+
 When new content is released, make sure to complete these tasks:
 
 - [ ] Add new content to model tables
@@ -10,11 +12,15 @@ If the content a new character weapon...
 If the content is a new item that should be drawable in the gacha...
 - [ ] Create a new row in the `gacha` table with the correct promotion and season flags
 
+## Asset tasks
+
 - [ ] Download images and upload to S3
 You can an download arbitrary number of images per model (`character`, `weapon`, `summon`) using Rake tasks:
 ```
 rake granblue:download_images[model, id1, id2, ...]
 ```
+
+## Index tasks
 
 - [ ] Rebuild multisearch caches for any affected models (`Character`, `Weapon`, `Summon`, `Job`) for search and @mentions
 ```
