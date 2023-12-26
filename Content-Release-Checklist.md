@@ -1,6 +1,8 @@
 When new content is released, make sure to complete these tasks:
 
-- [ ] Add new content to model tables (`Character`, `Weapon`, `Summon`, or `Job`)
+- [ ] Add new content to model tables
+
+The relevant models are `Character`, `Weapon`, `Summon`, and `Job`. 
 
 - [ ] If the content is a new character weapon, link the `Weapon` to its associated `Character` in `weapon.recruits_id`
 
